@@ -1,0 +1,6 @@
+{
+  "appId": "com.absolutelife.game",
+  "appName": "ABSOLUTE LIFE",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

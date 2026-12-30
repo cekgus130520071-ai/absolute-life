@@ -1,0 +1,9 @@
+{
+  "name": "ABSOLUTE LIFE",
+  "short_name": "Absolute Life",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#11101b",
+  "theme_color": "#11101b",
+  "icons": []
+}
